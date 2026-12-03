@@ -4,10 +4,17 @@ Use the fal MCP server for text-to-speech, voiceovers, music and sound effects f
 
 ## Real output
 
-Both made through the fal MCP:
+Both made through the fal MCP. Press play to listen.
 
-- [Voiceover (MP3, 1.5 s)](../docs/examples/voiceover.mp3): Eleven v4 reading “Welcome to our website.” Under $0.01.
-- [Music (MP3, 20 s)](../docs/examples/city-rain-lofi.mp3): ElevenLabs Music v2.5, “A 20-second lo-fi track with soft vocals about city rain.” About $0.20.
+**Voiceover:** Eleven v4 reading “Welcome to our website.” Under $0.01.
+
+https://github.com/user-attachments/assets/c892d235-d112-48c5-ac1d-38bd6eb6721e
+
+**Music:** ElevenLabs Music v2.5, “A 20-second lo-fi track with soft vocals about city rain.” About $0.20.
+
+https://github.com/user-attachments/assets/97e5b691-24f0-4373-8f97-1f2bddd258fa
+
+MP3 downloads: [voiceover](../docs/examples/voiceover.mp3) · [music](../docs/examples/city-rain-lofi.mp3)
 
 ## Prompts to try
 
