@@ -4,6 +4,10 @@ Use the fal MCP server as an AI image generator and image editor from your assis
 
 Drop in a photo and your agent uploads it with `upload_file`, picks an editing model and keeps your product or character consistent across every shot.
 
+<p align="center"><img src="../docs/examples/coffee-hero.jpg" width="720" alt="AI-generated hero image: a kraft coffee bag, shipping boxes and a ceramic cup on a sunlit oak table, with empty space on the left"></p>
+
+<p align="center"><sub>Real output from the fal MCP: Nano Banana 2.1, about $0.05. Prompt: “A warm, minimal hero image for a coffee subscription website, 16:9, with space on the left for a headline.”</sub></p>
+
 ## Prompts to try
 
 **Campaign shoot, behind the scenes included**

@@ -4,6 +4,12 @@ Turn an image or a text prompt into a textured 3D model from Claude, Cursor or a
 
 **Models that fit:** Hunyuan 3D Pro (the MCP's default pick), Tripo H3.1 (including multiview to 3D), Hyper3D Rodin and Trellis 2.
 
+## Real output
+
+<p align="center"><img src="../docs/examples/terra-3d-model.jpg" width="360" alt="Textured 3D model of a grey and orange trail shoe generated from a single product photo"></p>
+
+A single product photo of a trail shoe, run through the fal MCP with Hunyuan 3D Pro. The job returned a textured GLB, an OBJ with its material and texture map, and this preview render.
+
 ## Prompts to try
 
 **Product photo to 3D**

@@ -4,6 +4,16 @@ Use the fal MCP server as an AI video generator in Claude, ChatGPT, Cursor or an
 
 Video jobs run longer than a chat turn. Your agent submits them with `submit_job`, checks them with `check_job` and fetches the result with `get_job_result`, so a long render doesn't time out. `get_pricing` shows the cost before anything runs.
 
+## Example output
+
+<p align="center"><img src="../docs/examples/terra-h3-max.gif" width="320" alt="AI-generated product shot: a macro pass along a trail shoe's lugged sole, then the shoe on a mossy rock in forest mist"></p>
+
+One product photo to a 5-second shot, run through the fal MCP with MiniMax H3 Max at 768P ($0.40). The original MP4 has native forest sound; this GIF is silent and resized. Prompt:
+
+```text
+Launch film shot for the TERRA trail shoe: a slow macro pass along the lugged sole, then the shoe resting on a mossy rock in drifting mist. Keep the shoe exactly like the photo. Natural outdoor sound.
+```
+
 ## By use case
 
 | Make a… | Guide |
