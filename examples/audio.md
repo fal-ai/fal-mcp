@@ -10,9 +10,9 @@ Both made through the fal MCP. Press play to listen.
 
 https://github.com/user-attachments/assets/c892d235-d112-48c5-ac1d-38bd6eb6721e
 
-**Music:** ElevenLabs Music v2.5, “A 20-second lo-fi track with soft vocals about city rain.” About $0.20.
+**Music with vocals:** ElevenLabs Music v2.5, a 20-second lo-fi track sung from lyrics the agent wrote (“City rain on the window glass…”). About $0.20. For reliable vocals, give the model lyrics; a style prompt alone can come back instrumental.
 
-https://github.com/user-attachments/assets/97e5b691-24f0-4373-8f97-1f2bddd258fa
+https://github.com/user-attachments/assets/592fec8b-b781-4b28-87ab-a1f471f02910
 
 MP3 downloads: [voiceover](../docs/examples/voiceover.mp3) · [music](../docs/examples/city-rain-lofi.mp3)
 

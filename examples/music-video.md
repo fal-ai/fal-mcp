@@ -4,9 +4,9 @@ Make the track and the video in one conversation, or bring your own song. Your a
 
 **Models that fit:** ElevenLabs Music or MiniMax Music for the track; MiniMax H3 Max, Seedance 2.5 or Veo 3.1 for shots; sync-3 Lipsync to match a performer to vocals.
 
-A real track made through the fal MCP with ElevenLabs Music v2.5, from the track half of the first prompt below ([MP3](../docs/examples/city-rain-lofi.mp3)):
+A real track made through the fal MCP with ElevenLabs Music v2.5: 20 seconds of lo-fi, sung from lyrics the agent wrote for the first prompt below ([MP3](../docs/examples/city-rain-lofi.mp3)):
 
-https://github.com/user-attachments/assets/97e5b691-24f0-4373-8f97-1f2bddd258fa
+https://github.com/user-attachments/assets/592fec8b-b781-4b28-87ab-a1f471f02910
 
 ## Prompts to try
 
